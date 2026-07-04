@@ -1,3 +1,5 @@
+# The same number may be chosen from candidates unlimited number of times.
+
 def combination_sum(combination, target):
     curr = []
     res = []
