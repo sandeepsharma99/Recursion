@@ -30,5 +30,3 @@ combination = [1, 2, 3]
 target = 3
 
 print(combination_sum(combination, target))
-
-# TypeError: 'str' object does not support item assignment
